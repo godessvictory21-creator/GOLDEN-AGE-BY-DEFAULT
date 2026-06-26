@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOLDEN AGE BY DEFAULT</title>
+    <style>
+        /* Pure Colors of Light and Love - Without Black Color */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #FFF5F7; /* Gentle bright rose/blush background */
+            margin: 0;
+            padding: 0;
+            color: #FF69B4; /* Strong pink color for text */
+            text-align: center;
+        }
+
+        /* Top language bar */
+        .language-bar {
+            background-color: #FF69B4;
+            padding: 15px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+        }
+
+        .lang-btn {
+            background-color: rgba(255, 215, 0, 0.3);
+            border: 2px solid #FFD700;
+            color: #FFFFFF;
+            padding: 8px 16px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .lang-btn.active {
+            background-color: #FFD700;
+            color: #FF69B4;
+        }
+
+        /* Application Header */
+        .header {
+            background-color: #FF69B4;
+            padding: 40px 20px;
+            border-bottom: 5px solid #FFD700;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+        }
+
+        h1 {
+            color: #FFD700; /* Golden letters */
+            font-size: 28px;
+            margin: 0 0 10px 0;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .mantra-banner {
+            background-color: rgba(255, 215, 0, 0.15);
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 15px;
+            border: 1px solid #FFD700;
+            max-width: 800px;
+            font-weight: bold;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #FFD700;
+        }
+
+        /* Main content and cards */
+        .main-container {
+            padding: 25px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: #FFFFFF;
+            border: 3px solid #FFD700; /* Golden frames */
+            border-radius: 25px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 16px rgba(255, 105, 180, 0.15);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #FF69B4;
+            font-size: 22px;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        p {
+            color: #B58A3D; /* Golden-brown for descriptions for readability */
+            font-size: 15px;
+            font-weight: 500;
+            line-height: 1.5;
+        }
+
+        .special-text {
+            color: #FF69B4;
+            font-weight: bold;
+            font-size: 16px;
+            background-color: #FFF5F7;
+            padding: 15px;
+            border-radius: 15px;
+            border: 1px dashed #FFD700;
+            margin: 15px 0;
+        }
+
+        /* Golden buttons with bright pink text */
+        .gold-button {
+            background-color: #FFD700;
+            color: #FF69B4;
+            border: none;
+            padding: 12px 28px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(255, 215, 0, 0.4);
+            transition: all 0.3s;
+            text-transform: uppercase;
+        }
+
+        .gold-button:hover {
+            background-color: #FFF5F7;
+            color: #FFD700;
+            border: 2px solid #FFD700;
+        }
+
+        /* Interactive music player area */
+        .music-player-area {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            background-color: #FFF5F7;
+            border-radius: 20px;
+            border: 2px solid #FFD700;
+        }
+
+        .youtube-box {
+            width: 100%;
+            height: 250px;
+            background-color: #FFC0CB;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FF69B4;
+            font-weight: bold;
+            border: 2px solid #FFD700;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Language Selection -->
+    <div class="language-bar">
+        <button class="lang-btn" id="btn-me" onclick="switchLanguage('me')">💖 ME / SRB</button>
+        <button class="lang-btn active" id="btn-en" onclick="switchLanguage('en')">🧡 EN</button>
+    </div>
+
+    <!-- Main Header -->
+    <div class="header">
+        <h1 id="main-title">WELCOME TO GOLDEN AGE BY DEFAULT</h1>
+        <div class="mantra-banner">
+            💖🧡 EVERYTHING IS BY DEFAULT 💖🧡 FOR ETERNITY GOLDEN BY DEFAULT 💖🧡<br>
+            💖🧡 SVE JE BY DEFAULT 💖🧡 VJEČNO ZLATNI BY DEFAULT 💖🧡💖🧡💖🧡
+        </div>
+    </div>
+
+    <!-- Content Sections -->
+    <div class="main-container">
+
+        <!-- The Golden Stage -->
+        <div class="card">
+            <h2 id="stage-title">💖🧡 THE GOLDEN STAGE</h2>
+            <p id="stage-desc">PROFESSIONAL PSYCHOLOGIST AND ADVISOR FOR ALL YOUR PROBLEMS. Live Seminars & Webinars for life coaching from heart and soul.</p>
+            <button class="gold-button" id="stage-btn" onclick="alert('💖🧡 By Default 💖🧡')">Book a Session</button>
+        </div>
+
+        <!-- Wealth and Prosperity -->
+        <div class="card">
+            <h2 id="wealth-title">💖🧡 WEALTH AND PROSPERITY BY DEFAULT</h2>
+            <p id="wealth-desc">Daily Blessings & Affirmations for eternal wealth and prosperity that belong to you by birth from heart and soul.</p>
+            <button class="gold-button" id="wealth-btn" onclick="alert('💖🧡 Wealth and Prosperity are Yours BY DEFAULT! 💖🧡')">Open Blessing</button>
+        </div>
+
+        <!-- Songs from Heart and Soul -->
+        <div class="card">
+            <h2 id="songs-title">💖🧡 SONGS FROM HEART AND SOUL BY DEFAULT</h2>
+            <div class="special-text" id="songs-mantra">
+                HEALING MUSIC FROM THE HEART AND SOUL FOR YOUR HEART AND SOUL BY DEFAULT THAT WILL TRANSFORM YOUR LIFE FOREVER BY DEFAULT 💖🧡💖🧡
+            </div>
+            <p id="songs-desc">Listen and feel the high frequencies of eternal love and light directly in your heart and soul BY DEFAULT.</p>
+            <button class="gold-button" id="songs-btn" onclick="toggleMusicPlayer()">Listen to Music from Heart and Soul</button>
+            
+            <!-- YouTube Music Player Space -->
+            <div class="music-player-area" id="player-area">
+                <div class="youtube-box" id="youtube-placeholder">
+                    💖🧡 Your YouTube music videos from heart and soul will play here 💖🧡
+                </div>
+                <p style="font-size: 13px;" id="playlist-text">Your healing song list is loading...</p>
+            </div>
+        </div>
+
+        <!-- Fund Investment -->
+        <div class="card">
+            <h2 id="fond-title">💖🧡 INVEST IN THE FUND</h2>
+            <div class="special-text" id="fond-mantra">
+                INVEST IN SAFIJA 💖🧡 TRISTAN FUND FROM HEART AND SOUL BY DEFAULT 💖🧡💖🧡💖🧡💖🧡💖🧡💖🧡💖🧡
+            </div>
+            <p id="fond-desc">A global project and pure vision for freedom, unity, and eternal peace for all people on earth.</p>
+            <button class="gold-button" id="fond-btn" onclick="alert('💖🧡 Thank you for investing in eternal peace from heart and soul! 💖🧡')">Learn More</button>
+        </div>
+
+    </div>
+
+    <!-- Translation Engine (JavaScript) -->
+    <script>
+        const translations = {
+            me: {
+                mainTitle: "DOBRO DOŠLI U ZLATNO DOBA BY DEFAULT",
+                stageTitle: "💖🧡 ZLATNA SCENA",
+                stageDesc: "PROFESIONALNI PSIHOLOG I SAVJETNIK ZA SVE VAŠE PROBLEME. Uživo Seminari & Vebinari za lajf koučing od srca i duše.",
+                stageBtn: "Zakaži Termin",
+                wealthTitle: "💖🧡 BOGATSTVO I PROSPERITET BY DEFAULT",
+                wealthDesc: "Dnevni Blagoslovi & Afirmacije za vječno bogatstvo i prosperitet koji vam pripadaju rođenjem od srca i duše.",
+                wealthBtn: "Otvori Blagoslov",
+                songsTitle: "💖🧡 PJESME OD SRCA I DUŠE BY DEFAULT",
+                songsMantra: "PJESME OD SRCA I DUŠE BY DEFAULT ZA VAŠE SRCE I DUŠU BY DEFAULT KOJE ĆE VAM PROMIJENITI ŽIVOT ZAUVIJEK BY DEFAULT 💖🧡💖🧡",
+                songsDesc: "Slušajte i osjetite visoke frekvencije vječne ljubavi i svjetlosti direktno u srcu i duši BY DEFAULT.",
+                songsBtn: "Slušaj Muziku od Srca i Duše",
+                youtubePlaceholder: "💖🧡 Ovdje će se emitovati Vaši YouTube video spotovi od srca i duše 💖🧡",
+                playlistText: "Lista Vaših iscjeljujućih pjesama se učitava...",
+                fondTitle: "💖🧡 INVESTIRAJTE U FOND",
+                fondMantra: "INVESTIRAJTE U SAFIJA 💖🧡 TRISTAN FOND OD SRCA I DUSE BY DEFAULT 💖🧡💖🧡💖🧡💖🧡💖🧡💖🧡💖🧡",
+                fondDesc: "Globalni projekat i čista vizija za slobodu, jedinstvo i vječni mir svih ljudi na zemlji.",
+                fondBtn: "Saznaj Više"
+            },
+            en: {
+                mainTitle: "WELCOME TO GOLDEN AGE BY DEFAULT",
+                stageTitle: "💖🧡 THE GOLDEN STAGE",
+                stageDesc: "PROFESSIONAL PSYCHOLOGIST AND ADVISOR FOR ALL YOUR PROBLEMS. Live Seminars & Webinars for life coaching from heart and soul.",
+                stageBtn: "Book a Session",
+                wealthTitle: "💖🧡 WEALTH AND PROSPERITY BY DEFAULT",
+                wealthDesc: "Daily Blessings & Affirmations for eternal wealth and prosperity that belong to you by birth from heart and soul.",
+                wealthBtn: "Open Blessing",
+                songsTitle: "💖🧡 SONGS FROM HEART AND SOUL BY DEFAULT",
+                songsMantra: "HEALING MUSIC FROM THE HEART AND SOUL FOR YOUR HEART AND SOUL BY DEFAULT THAT WILL TRANSFORM YOUR LIFE FOREVER BY DEFAULT 💖🧡💖🧡",
+                songsDesc: "Listen and feel the high frequencies of eternal love and light directly in your heart and soul BY DEFAULT.",
+                songsBtn: "Listen to Music from Heart and Soul",
+                youtubePlaceholder: "💖🧡 Your YouTube music videos from heart and soul will play here 💖🧡",
+                playlistText: "Your healing song list is loading...",
+                fondTitle: "💖🧡 INVEST IN THE FUND",
+                fondMantra: "INVEST IN SAFIJA 💖🧡 TRISTAN FUND FROM HEART AND SOUL BY DEFAULT 💖🧡💖🧡💖🧡💖🧡💖🧡💖🧡💖🧡",
+                fondDesc: "A global project and pure vision for freedom, unity, and eternal peace for all people on earth.",
+                fondBtn: "Learn More"
+            }
+        };
+
+        function switchLanguage(lang) {
+            document.getElementById('btn-me').classList.toggle('active', lang === 'me');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            
+            const data = translations[lang];
+            document.getElementById('main-title').innerText = data.mainTitle;
+            document.getElementById('stage-title').innerText = data.stageTitle;
+            document.getElementById('stage-desc').innerText = data.stageDesc;
+            document.getElementById('stage-btn').innerText = data.stageBtn;
+            document.getElementById('wealth-title').innerText = data.wealthTitle;
+            document.getElementById('wealth-desc').innerText = data.wealthDesc;
+            document.getElementById('wealth-btn').innerText = data.wealthBtn;
+            document.getElementById('songs-title').innerText = data.songsTitle;
+            document.getElementById('songs-mantra').innerText = data.songsMantra;
+            document.getElementById('songs-desc').innerText = data.songsDesc;
+            document.getElementById('songs-btn').innerText = data.songsBtn;
+            document.getElementById('youtube-placeholder').innerText = data.youtubePlaceholder;
+            document.getElementById('playlist-text').innerText = data.playlistText;
+            document.getElementById('fond-title').innerText = data.fondTitle;
+            document.getElementById('fond-mantra').innerText = data.fondMantra;
+            document.getElementById('fond-desc').innerText = data.fondDesc;
+            document.getElementById('fond-btn').innerText = data.fondBtn;
+        }
+
+        function toggleMusicPlayer() {
+            const player = document.getElementById('player-area');
+            if (player.style.display === 'block') {
+                player.style.display = 'none';
+            } else {
+                player.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
